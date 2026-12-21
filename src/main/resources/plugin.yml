@@ -1,0 +1,10 @@
+name: SharkBotV2
+version: 1.0.0
+main: com.shark.bot.SharkBotPlugin
+api-version: '1.21'
+description: Practice Bot Plugin with /Bot menu
+author: Vye78, DrShark, DeepSeek
+commands:
+  bot:
+    description: Buka menu Bot Practice
+    usage: /bot

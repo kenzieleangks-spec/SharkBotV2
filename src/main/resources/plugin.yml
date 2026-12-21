@@ -4,6 +4,7 @@ main: com.shark.bot.SharkBotPlugin
 api-version: '1.21'
 description: Practice Bot Plugin with /Bot menu
 author: Vye78, DrShark, DeepSeek
+depend: [Citizens]
 commands:
   bot:
     description: Buka menu Bot Practice
